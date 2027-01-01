@@ -1,0 +1,7811 @@
+{
+  "source": "15D1 - PMSM retour avec stockage 22.2s",
+  "purpose": "inventaire original en lecture seule",
+  "device_count": 173,
+  "pin_count": 433,
+  "pair_count": 682,
+  "fin_p1_connected_to_fin_ur1": true,
+  "matches_expected_inventory": true,
+  "solver": {
+    "EndTime": "22.2",
+    "TimeStep": "5e-07",
+    "FixedTimeStep": "True",
+    "StopAtSteadyState": "False",
+    "CompressScopes": "True",
+    "BaseFrequencyParameterEnabled": "False",
+    "BaseFrequency": "10000.0",
+    "NumberOfBasePeriodsSavedParameterEnabled": "False",
+    "NumberOfBasePeriodsSaved": "200",
+    "NumberOfPointsToSimulate": "0",
+    "SaveInitialPoint": "True",
+    "DualStageElectroThermalAnalysis": "False"
+  },
+  "groups_documentary_only": {
+    "SC01_TRAJECTOIRE_VITESSE": {
+      "description": "Consignes N et x ; boucle de position ; PI vitesse ; gravite et inertie.",
+      "members": [
+        "CORR_POSITION",
+        "ERREUR_VITESSE",
+        "ERREUR_XREF_DIAG",
+        "HORLOGE_DIAG",
+        "HORLOGE_VIT_DIAG",
+        "IQ_COMP_GRAV",
+        "IQ_REF",
+        "N_CMD",
+        "N_DIAG_ECH",
+        "N_MAX",
+        "N_REF",
+        "PI_VITESSE",
+        "V_CABINE",
+        "X_CONT",
+        "X_CONT_ECH",
+        "X_MES",
+        "X_REF"
+      ]
+    },
+    "SC02_COMMANDE_FOC": {
+      "description": "Park, Id/Iq, PI courants, FCEM, decouplage et modulation abc.",
+      "members": [
+        "AUTORISATION_PI_D",
+        "AUTORISATION_PI_Q",
+        "COMPENSATION_FCEM",
+        "COMPOSANTE_ZERO",
+        "COMP_TM_U",
+        "COMP_TM_V",
+        "COMP_TM_W",
+        "CONSTANTE_1",
+        "DECOUPLAGE_D",
+        "DECOUPLAGE_Q",
+        "ERREUR_ID",
+        "ERREUR_IQ",
+        "ID_MES",
+        "ID_REF",
+        "IQ_MES",
+        "PARK_ABC_DQ",
+        "PARK_DQ_ABC",
+        "PARK_IREF_ABC",
+        "PI_ID",
+        "PI_IQ"
+      ]
+    },
+    "SC03_PWM_TEMPS_MORTS": {
+      "description": "PWM 10 kHz ; autorisation ; six commandes ; temps morts 2 us.",
+      "members": [
+        "COMP_U",
+        "COMP_V",
+        "COMP_W",
+        "DT_U_B",
+        "DT_U_H",
+        "DT_V_B",
+        "DT_V_H",
+        "DT_W_B",
+        "DT_W_H",
+        "ENABLE_PWM",
+        "ENABLE_U_B",
+        "ENABLE_U_H",
+        "ENABLE_V_B",
+        "ENABLE_V_H",
+        "ENABLE_W_B",
+        "ENABLE_W_H",
+        "NOT_U",
+        "NOT_V",
+        "NOT_W",
+        "PORTEUSE_PWM"
+      ]
+    },
+    "SC04_COMMANDE_FREIN": {
+      "description": "Hysteresis 580/575 V ; commande du frein resistif de secours.",
+      "members": [
+        "COMP_FREIN_OFF",
+        "COMP_FREIN_ON",
+        "RS_FREIN",
+        "SEUIL_OFF",
+        "SEUIL_ON"
+      ]
+    },
+    "SC05_GESTION_DCDC": {
+      "description": "Gestion charge 570 V / decharge 567 V (15D1) ; PI et PWM DC/DC ; isolation.",
+      "members": [
+        "DCDC_CMD_ISO",
+        "DCDC_COMP_PWM",
+        "DCDC_DT_B",
+        "DCDC_DT_H",
+        "DCDC_D_CMD",
+        "DCDC_ENABLE_B",
+        "DCDC_ENABLE_DCDC",
+        "DCDC_ENABLE_H",
+        "DCDC_ERREUR_I",
+        "DCDC_I_REF",
+        "DCDC_MOD_PWM",
+        "DCDC_NOT_PWM",
+        "DCDC_PI_I",
+        "DCDC_PORTEUSE",
+        "DCDC_READY",
+        "DCDC_RESET_ISO",
+        "DCDC_RS_ISO",
+        "DCDC_SEUIL_READY"
+      ]
+    },
+    "SC06_BILAN_ENERGETIQUE": {
+      "description": "Puissances et integrales en J ; sorties echantillonnees et horloge.",
+      "members": [
+        "FIN_E_RESEAU",
+        "FIN_INT_RESEAU",
+        "FIN_P1",
+        "FIN_P2",
+        "FIN_P3",
+        "FIN_P_RESEAU",
+        "FIN_T",
+        "FIN_U_BUS",
+        "MES_E_DC_IN",
+        "MES_E_DC_OUT",
+        "MES_E_DC_PERTE",
+        "MES_E_MOTEUR",
+        "MES_E_TEST",
+        "MES_INT_DC_IN",
+        "MES_INT_DC_OUT",
+        "MES_INT_DC_PERTE",
+        "MES_INT_MOTEUR",
+        "MES_INT_TEST",
+        "MES_P_DC_IN",
+        "MES_P_DC_OUT",
+        "MES_P_DC_PERTE",
+        "MES_P_MOTEUR",
+        "MES_T",
+        "MES_UN_WATT"
+      ]
+    }
+  },
+  "devices": {
+    "V1_L1": {
+      "type": "DeprecatedACVoltageSource",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        4.0,
+        72.0
+      ],
+      "parameters": {
+        "Frequency": "50.0",
+        "Amplitude": "326.5986323710904",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "R_RESEAU_1": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        6.0,
+        58.0
+      ],
+      "parameters": {
+        "Value": "0.1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "L_RESEAU_1": {
+      "type": "Inductor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        6.0,
+        46.0
+      ],
+      "parameters": {
+        "Value": "0.0001",
+        "Iinit": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "V2_L2": {
+      "type": "DeprecatedACVoltageSource",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        24.0,
+        72.0
+      ],
+      "parameters": {
+        "Frequency": "50.0",
+        "Amplitude": "326.5986323710904",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "R_RESEAU_2": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        26.0,
+        58.0
+      ],
+      "parameters": {
+        "Value": "0.1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "L_RESEAU_2": {
+      "type": "Inductor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        26.0,
+        46.0
+      ],
+      "parameters": {
+        "Value": "0.0001",
+        "Iinit": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "V3_L3": {
+      "type": "DeprecatedACVoltageSource",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        44.0,
+        72.0
+      ],
+      "parameters": {
+        "Frequency": "50.0",
+        "Amplitude": "326.5986323710904",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "R_RESEAU_3": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        46.0,
+        58.0
+      ],
+      "parameters": {
+        "Value": "0.1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "L_RESEAU_3": {
+      "type": "Inductor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        46.0,
+        46.0
+      ],
+      "parameters": {
+        "Value": "0.0001",
+        "Iinit": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "Ground1": {
+      "type": "Ground",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        24.0,
+        86.0
+      ],
+      "parameters": {
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "2",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "G": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "D1": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        14.0,
+        14.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D2": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        14.0,
+        30.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D3": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        34.0,
+        14.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D4": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        34.0,
+        30.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D5": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        54.0,
+        14.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D6": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        54.0,
+        30.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "R_PRECHARGE": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        76.0,
+        16.0
+      ],
+      "parameters": {
+        "Value": "68.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "K1_BYPASS": {
+      "type": "Switch",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        76.0,
+        4.0
+      ],
+      "parameters": {
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "C_DC": {
+      "type": "Capacitor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        106.0,
+        22.0
+      ],
+      "parameters": {
+        "Value": "0.0047",
+        "Vinit": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "VP_DC": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        125.0,
+        23.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "PORTEUSE_PWM": {
+      "type": "TriangularWave2",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        144.0,
+        2.0
+      ],
+      "parameters": {
+        "Frequency": "10000.0",
+        "Amplitude": "2.0",
+        "Offset": "-1.0",
+        "DutyCycle": "0.5",
+        "PhaseShift": "0.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "T_U_H": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        200.0,
+        20.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "T_U_B": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        200.0,
+        48.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "D_U_H": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        214.0,
+        18.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D_U_B": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        214.0,
+        46.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "COMP_U": {
+      "type": "Comparator",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        154.0,
+        14.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "NOT_U": {
+      "type": "NotGate",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        154.0,
+        42.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "ENABLE_U_H": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        168.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "ENABLE_U_B": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        168.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DT_U_H": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        184.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DT_U_B": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        184.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "T_V_H": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        264.0,
+        20.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "T_V_B": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        264.0,
+        48.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "D_V_H": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        278.0,
+        18.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D_V_B": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        278.0,
+        46.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "COMP_V": {
+      "type": "Comparator",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        218.0,
+        14.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "NOT_V": {
+      "type": "NotGate",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        218.0,
+        42.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "ENABLE_V_H": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        232.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "ENABLE_V_B": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        232.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DT_V_H": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        248.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DT_V_B": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        248.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "T_W_H": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        328.0,
+        20.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "T_W_B": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        328.0,
+        48.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "D_W_H": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        342.0,
+        18.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "D_W_B": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        342.0,
+        46.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "270",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "COMP_W": {
+      "type": "Comparator",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        282.0,
+        14.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "NOT_W": {
+      "type": "NotGate",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        282.0,
+        42.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "ENABLE_W_H": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        296.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "ENABLE_W_B": {
+      "type": "Product",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        296.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DT_W_H": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        312.0,
+        20.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DT_W_B": {
+      "type": "DeadTime",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        312.0,
+        48.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "U_UV": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        390.0,
+        12.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "PMSM_ASCENSEUR": {
+      "type": "PMSM",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        420.0,
+        34.0
+      ],
+      "parameters": {
+        "Rs": "0.67",
+        "Ke": "8.838834764831843",
+        "NPP": "4",
+        "J": "34.16824465587154",
+        "B": "0.0",
+        "InitialSpeed": "0.0",
+        "Disabled": "False",
+        "Ld": [
+          [
+            0.01,
+            0.05
+          ],
+          [
+            40.0,
+            0.05
+          ],
+          [
+            100.0,
+            0.025
+          ]
+        ],
+        "Lq": [
+          [
+            0.01,
+            0.005
+          ],
+          [
+            40.0,
+            0.005
+          ],
+          [
+            100.0,
+            0.0025
+          ]
+        ]
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "A": "Simba.Data.DevicePin",
+        "B": "Simba.Data.DevicePin",
+        "C": "Simba.Data.DevicePin",
+        "R": "Simba.Data.DevicePin",
+        "Angle": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Te": false
+      }
+    },
+    "COUPLE_MOTEUR": {
+      "type": "TorqueProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        440.0,
+        34.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "VITESSE_RPM": {
+      "type": "SpeedProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        440.0,
+        20.0
+      ],
+      "parameters": {
+        "Gain": "9.549296585513721",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "I_U": {
+      "type": "CurrentProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        400.0,
+        58.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "I_V": {
+      "type": "CurrentProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        400.0,
+        70.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "I_W": {
+      "type": "CurrentProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        400.0,
+        82.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "PARK_ABC_DQ": {
+      "type": "ABC2DQ0",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        80.0,
+        130.0
+      ],
+      "parameters": {
+        "B": "Simba.Data.DevicePin",
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "A": "Simba.Data.DevicePin",
+        "B": "Simba.Data.DevicePin",
+        "C": "Simba.Data.DevicePin",
+        "D": "Simba.Data.DevicePin",
+        "Q": "Simba.Data.DevicePin",
+        "Zero": "Simba.Data.DevicePin",
+        "Angle": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "A": false,
+        "B": false,
+        "C": false,
+        "Angle": false,
+        "D": false,
+        "Q": false,
+        "Zero": false
+      }
+    },
+    "CONSTANTE_1": {
+      "type": "Constant",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        100.0,
+        160.0
+      ],
+      "parameters": {
+        "Value": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "ID_MES": {
+      "type": "Product",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        110.0,
+        125.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "IQ_MES": {
+      "type": "Product",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        110.0,
+        145.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "ID_REF": {
+      "type": "Constant",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        135.0,
+        105.0
+      ],
+      "parameters": {
+        "Value": "0.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "N_MAX": {
+      "type": "Constant",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        135.0,
+        165.0
+      ],
+      "parameters": {
+        "Value": "50.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "IQ_REF": {
+      "type": "Product",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        155.0,
+        165.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "ERREUR_ID": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        175.0,
+        125.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "NumberOfInputs": "2",
+        "Expression": "i1-i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "ERREUR_IQ": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        175.0,
+        145.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "NumberOfInputs": "2",
+        "Expression": "i1-i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "AUTORISATION_PI_D": {
+      "type": "Product",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        195.0,
+        125.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "AUTORISATION_PI_Q": {
+      "type": "Product",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        195.0,
+        145.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "PI_ID": {
+      "type": "DiscretePID",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        220.0,
+        125.0
+      ],
+      "parameters": {
+        "Iinit": "0.0",
+        "SamplingTime": "0.0001",
+        "Disabled": "False",
+        "Kp": "0.33362045878829666",
+        "Ki": "4.470514147763175",
+        "Kd": "0.0",
+        "Kf": "0.0",
+        "Kb": "0.0",
+        "Umin": "-0.35",
+        "Umax": "0.35",
+        "IntegrationMethod": "1",
+        "SaturationMethod": "1"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false,
+        "Proportional contribution": false,
+        "Integrale contribution": false,
+        "Derivative contribution": false,
+        "Output before saturation": false
+      }
+    },
+    "PI_IQ": {
+      "type": "DiscretePID",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        220.0,
+        145.0
+      ],
+      "parameters": {
+        "Iinit": "0.0",
+        "SamplingTime": "0.0001",
+        "Disabled": "False",
+        "Kp": "0.03336204587882966",
+        "Ki": "4.470514147763175",
+        "Kd": "0.0",
+        "Kf": "0.0",
+        "Kb": "0.0",
+        "Umin": "-0.35",
+        "Umax": "0.35",
+        "IntegrationMethod": "1",
+        "SaturationMethod": "1"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false,
+        "Proportional contribution": false,
+        "Integrale contribution": false,
+        "Derivative contribution": false,
+        "Output before saturation": false
+      }
+    },
+    "PARK_DQ_ABC": {
+      "type": "DQ02ABC",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        255.0,
+        130.0
+      ],
+      "parameters": {
+        "B": "Simba.Data.DevicePin",
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "D": "Simba.Data.DevicePin",
+        "Q": "Simba.Data.DevicePin",
+        "Zero": "Simba.Data.DevicePin",
+        "A": "Simba.Data.DevicePin",
+        "B": "Simba.Data.DevicePin",
+        "C": "Simba.Data.DevicePin",
+        "Angle": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "D": false,
+        "Q": false,
+        "Zero": false,
+        "Angle": false,
+        "A": false,
+        "B": false,
+        "C": false
+      }
+    },
+    "COMPOSANTE_ZERO": {
+      "type": "Constant",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        240.0,
+        165.0
+      ],
+      "parameters": {
+        "Value": "0.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "ENABLE_PWM": {
+      "type": "Step",
+      "family": "SC03_PWM_TEMPS_MORTS",
+      "position": [
+        144.0,
+        90.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "FinalValue": "1.0",
+        "StepTime": "4.15"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "CHARGE_MECANIQUE": {
+      "type": "ConstantTorque",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        456.0,
+        34.0
+      ],
+      "parameters": {
+        "Value": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "N_REF": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        150.0,
+        210.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "-(max(0,min(i1,min(10*(time-4.2),i1*(19.2-time)/7))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "ERREUR_VITESSE": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        180.0,
+        210.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "2",
+        "Expression": "i1-i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "PI_VITESSE": {
+      "type": "DiscretePID",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        210.0,
+        210.0
+      ],
+      "parameters": {
+        "Iinit": "0.0",
+        "SamplingTime": "0.001",
+        "Disabled": "False",
+        "Kp": "1.0990441499781591",
+        "Ki": "1.0990441499781591",
+        "Kd": "0.0",
+        "Kf": "0.0",
+        "Kb": "0.0",
+        "Umin": "-1.6211924140030725",
+        "Umax": "6.072310968782318",
+        "IntegrationMethod": "1",
+        "SaturationMethod": "1"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false,
+        "Proportional contribution": false,
+        "Integrale contribution": false,
+        "Derivative contribution": false,
+        "Output before saturation": false
+      }
+    },
+    "COMPENSATION_FCEM": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        260.0,
+        250.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "2",
+        "Expression": "max(-0.35,min(0.35,i1+0.00327646234377461*i2))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "COMP_TM_U": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        300.0,
+        240.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "2",
+        "Expression": "max(-0.95,min(0.95,i1+0.04*max(-1,min(1,i2/0.5))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "COMP_TM_V": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        300.0,
+        280.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "2",
+        "Expression": "max(-0.95,min(0.95,i1+0.04*max(-1,min(1,i2/0.5))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "COMP_TM_W": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        300.0,
+        320.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "2",
+        "Expression": "max(-0.95,min(0.95,i1+0.04*max(-1,min(1,i2/0.5))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "PARK_IREF_ABC": {
+      "type": "DQ02ABC",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        380.0,
+        340.0
+      ],
+      "parameters": {
+        "B": "Simba.Data.DevicePin",
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "D": "Simba.Data.DevicePin",
+        "Q": "Simba.Data.DevicePin",
+        "Zero": "Simba.Data.DevicePin",
+        "A": "Simba.Data.DevicePin",
+        "B": "Simba.Data.DevicePin",
+        "C": "Simba.Data.DevicePin",
+        "Angle": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "D": false,
+        "Q": false,
+        "Zero": false,
+        "Angle": false,
+        "A": false,
+        "B": false,
+        "C": false
+      }
+    },
+    "DECOUPLAGE_D": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        300.0,
+        360.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "3",
+        "Expression": "max(-0.35,min(0.35,i1-7.41378797307326e-06*i2*i3))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": false
+      }
+    },
+    "CHARGE_CONTROLEE": {
+      "type": "ControlledTorque",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        340.0,
+        100.0
+      ],
+      "parameters": {
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "In": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false
+      }
+    },
+    "COUPLE_REF": {
+      "type": "PiecewiseLinear",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        340.0,
+        150.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "Disabled": "False",
+        "TimeValueMatrix": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            4.2,
+            0.0
+          ],
+          [
+            4.7,
+            48.790937241609164
+          ],
+          [
+            22.2,
+            48.790937241609164
+          ]
+        ]
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "U_WV": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        240.0,
+        100.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "R_FREIN": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        420.0,
+        120.0
+      ],
+      "parameters": {
+        "Value": "25.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "T_FREIN": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        420.0,
+        170.0
+      ],
+      "parameters": {
+        "Ron": "0.1",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "SEUIL_ON": {
+      "type": "Constant",
+      "family": "SC04_COMMANDE_FREIN",
+      "position": [
+        475.0,
+        220.0
+      ],
+      "parameters": {
+        "Value": "580.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "SEUIL_OFF": {
+      "type": "Constant",
+      "family": "SC04_COMMANDE_FREIN",
+      "position": [
+        475.0,
+        275.0
+      ],
+      "parameters": {
+        "Value": "575.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "COMP_FREIN_ON": {
+      "type": "Comparator",
+      "family": "SC04_COMMANDE_FREIN",
+      "position": [
+        530.0,
+        220.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "COMP_FREIN_OFF": {
+      "type": "Comparator",
+      "family": "SC04_COMMANDE_FREIN",
+      "position": [
+        530.0,
+        275.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "RS_FREIN": {
+      "type": "SRFlipFlop",
+      "family": "SC04_COMMANDE_FREIN",
+      "position": [
+        585.0,
+        245.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "S": "Simba.Data.DevicePin",
+        "R": "Simba.Data.DevicePin",
+        "Q": "Simba.Data.DevicePin",
+        "notQ": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "S": false,
+        "R": false,
+        "Q": false,
+        "!Q": false
+      }
+    },
+    "R_FUITE": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        450.0,
+        160.0
+      ],
+      "parameters": {
+        "Value": "10000000.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DECOUPLAGE_Q": {
+      "type": "UserDefinedExpression",
+      "family": "SC02_COMMANDE_FOC",
+      "position": [
+        300.0,
+        419.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "3",
+        "Expression": "max(-0.35,min(0.35,i1+7.41378797307326e-05*i2*i3))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": false
+      }
+    },
+    "V_DIAG_Q": {
+      "type": "ControlledVoltageSource",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        615.0,
+        245.0
+      ],
+      "parameters": {
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "In": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "In": false
+      }
+    },
+    "R_DIAG_Q": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        629.0,
+        243.0
+      ],
+      "parameters": {
+        "Value": "1000.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "90",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "GND_DIAG_Q": {
+      "type": "Ground",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        617.0,
+        261.0
+      ],
+      "parameters": {
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "2",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "G": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "IQ_COMP_GRAV": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        649.0,
+        210.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "2",
+        "Expression": "max(-8,min(8,i1-i2/13.258252147247763+((-2.6987646437047559)*(min(1,max(0,(time-4.2000000000000002)/0.001))-min(1,max(0,(time-9.1999999999999993)/0.001)))+1.9276890312176822*(min(1,max(0,(time-12.199999999999999)/0.001))-min(1,max(0,(time-19.199999999999999)/0.001))))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": true
+      }
+    },
+    "V_CABINE": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        729.0,
+        270.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "0.013020833333333334*i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "X_MES": {
+      "type": "DigitalIntegrator",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        799.0,
+        270.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-100.0",
+        "Upper": "100.0",
+        "WrappedMode": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "X_REF": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        799.0,
+        210.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "-(0.013020833333333334*i1*((max(0,min(5,time-4.2)))*(max(0,min(5,time-4.2)))/10+(max(0,min(3,time-9.2)))+(max(0,min(7,time-12.2)))-(max(0,min(7,time-12.2)))*(max(0,min(7,time-12.2)))/14))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "CORR_POSITION": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        869.0,
+        240.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "2",
+        "Expression": "min(1,max(0,(time-4.2)/0.001))*max(-2,min(2,30.719999999999999*(i1-i2)))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "N_CMD": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        939.0,
+        240.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "2",
+        "Expression": "i1+i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "HORLOGE_DIAG": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1019.0,
+        210.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "time+0*i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "ERREUR_XREF_DIAG": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1019.0,
+        290.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "2",
+        "Expression": "1000*(i1-(0.013020833333333334*i2*((max(0,min(5,time-4.2)))*(max(0,min(5,time-4.2)))/10+(max(0,min(3,time-9.2)))+(max(0,min(7,time-12.2)))-(max(0,min(7,time-12.2)))*(max(0,min(7,time-12.2)))/14)))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "X_CONT": {
+      "type": "Integral",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1099.0,
+        300.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-100.0",
+        "Upper": "100.0",
+        "WrappedMode": "False",
+        "TimeConstant": "76.8"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "X_CONT_ECH": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1169.0,
+        300.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": true
+      }
+    },
+    "N_DIAG_ECH": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1249.0,
+        380.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": true
+      }
+    },
+    "HORLOGE_VIT_DIAG": {
+      "type": "UserDefinedExpression",
+      "family": "SC01_TRAJECTOIRE_VITESSE",
+      "position": [
+        1249.0,
+        440.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "1",
+        "Expression": "time+0*i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "DCDC_T_H": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        71.0,
+        -208.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "DCDC_T_B": {
+      "type": "IdealIGBT",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        161.0,
+        -208.0
+      ],
+      "parameters": {
+        "Ron": "0.0",
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "Collector": "Simba.Data.DevicePin",
+        "Emitter": "Simba.Data.DevicePin",
+        "Gate": "Simba.Data.DevicePin"
+      },
+      "scopes": {}
+    },
+    "DCDC_D_H": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        116.0,
+        -208.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_D_B": {
+      "type": "IdealDiode",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        206.0,
+        -208.0
+      ],
+      "parameters": {
+        "Vf": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "Anode": "Simba.Data.DevicePin",
+        "Cathode": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_L_DCDC": {
+      "type": "Inductor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        251.0,
+        -208.0
+      ],
+      "parameters": {
+        "Value": "0.01",
+        "Iinit": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_R_SERIE": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        296.0,
+        -208.0
+      ],
+      "parameters": {
+        "Value": "0.2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_I_L": {
+      "type": "CurrentProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        26.0,
+        -173.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "DCDC_I_BUS": {
+      "type": "CurrentProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        26.0,
+        -208.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "DCDC_ERREUR_I": {
+      "type": "UserDefinedExpression",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        81.0,
+        -93.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "3",
+        "Expression": "i3*(i1-i2)",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": false
+      }
+    },
+    "DCDC_PI_I": {
+      "type": "DiscretePID",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        136.0,
+        -93.0
+      ],
+      "parameters": {
+        "Iinit": "0.0",
+        "SamplingTime": "0.0001",
+        "Disabled": "False",
+        "Kp": "0.02188738161833482",
+        "Ki": "6.9873305494437945",
+        "Kd": "0.0",
+        "Kf": "0.0",
+        "Kb": "0.0",
+        "Umin": "-0.34247787610619473",
+        "Umax": "0.4575221238938053",
+        "IntegrationMethod": "1",
+        "SaturationMethod": "1"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false,
+        "Proportional contribution": false,
+        "Integrale contribution": false,
+        "Derivative contribution": false,
+        "Output before saturation": false
+      }
+    },
+    "DCDC_MOD_PWM": {
+      "type": "UserDefinedExpression",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        246.0,
+        -93.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "1",
+        "Expression": "2*i1-1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "DCDC_PORTEUSE": {
+      "type": "TriangularWave2",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        301.0,
+        -93.0
+      ],
+      "parameters": {
+        "Frequency": "10000.0",
+        "Amplitude": "2.0",
+        "Offset": "-1.0",
+        "DutyCycle": "0.5",
+        "PhaseShift": "0.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "DCDC_COMP_PWM": {
+      "type": "Comparator",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        26.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DCDC_NOT_PWM": {
+      "type": "NotGate",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        81.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DCDC_DT_H": {
+      "type": "DeadTime",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        246.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DCDC_DT_B": {
+      "type": "DeadTime",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        301.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "nan",
+        "RisingEdgeDelay": "2e-06",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "DCDC_R_ESR": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        206.0,
+        -173.0
+      ],
+      "parameters": {
+        "Value": "0.18",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_C_SC": {
+      "type": "Capacitor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        251.0,
+        -173.0
+      ],
+      "parameters": {
+        "Value": "6.666666666666667",
+        "Vinit": "251.19685938534911",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": true,
+        "Current": false
+      }
+    },
+    "DCDC_VP_SC": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        296.0,
+        -173.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "DCDC_I_REF": {
+      "type": "UserDefinedExpression",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        26.0,
+        -93.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "3",
+        "Expression": "i3*(max(0,min(2.5,1.3347998866572313*(i1-570)))*max(0,min(1,(300-i2)/5))-max(0,min(2.5,1.3347998866572313*(567-i1)))*max(0,min(1,(i2-250)/0.5))*min(1,max(0,(time-4.2)/0.01))*min(1,max(0,(19.2-time)/0.01)))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": true
+      }
+    },
+    "DCDC_D_CMD": {
+      "type": "UserDefinedExpression",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        191.0,
+        -93.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "3",
+        "Expression": "max(0.1,min(0.9,i1+i2/max(1,i3)))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": false
+      }
+    },
+    "DCDC_K_ISO": {
+      "type": "ControlledSwitchWithThreshold",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        71.0,
+        -173.0
+      ],
+      "parameters": {
+        "Ron": "0.1",
+        "Disabled": "False",
+        "OnValue": "0.9",
+        "OffValue": "0.1"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "In": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "In": false
+      }
+    },
+    "DCDC_R_ISO_FUITE": {
+      "type": "Resistor",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        116.0,
+        -173.0
+      ],
+      "parameters": {
+        "Value": "10000000.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "6",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false
+      }
+    },
+    "DCDC_VP_ISO": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        161.0,
+        -173.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "DCDC_CMD_ISO": {
+      "type": "UserDefinedExpression",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        26.0,
+        -128.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "NumberOfInputs": "2",
+        "Expression": "min(1,min(max(0,(time-4.005)/0.001),min(max(0,(i1-550)/5),max(0,(i1-i2-50)/5))))",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "DCDC_ENABLE_H": {
+      "type": "AndGate",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        136.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DCDC_ENABLE_B": {
+      "type": "AndGate",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        191.0,
+        -58.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DCDC_SEUIL_READY": {
+      "type": "Constant",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        81.0,
+        -128.0
+      ],
+      "parameters": {
+        "Value": "0.99",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "DCDC_READY": {
+      "type": "Comparator",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        136.0,
+        -128.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In1": "Simba.Data.DevicePin",
+        "In2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Input 1": false,
+        "Input 2": false,
+        "Out": false
+      }
+    },
+    "DCDC_RESET_ISO": {
+      "type": "Step",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        191.0,
+        -128.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False",
+        "InitialValue": "1.0",
+        "FinalValue": "0.0",
+        "StepTime": "4.005"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "DCDC_RS_ISO": {
+      "type": "SRFlipFlop",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        246.0,
+        -128.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0001",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "S": "Simba.Data.DevicePin",
+        "R": "Simba.Data.DevicePin",
+        "Q": "Simba.Data.DevicePin",
+        "notQ": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "S": false,
+        "R": false,
+        "Q": false,
+        "!Q": false
+      }
+    },
+    "DCDC_ENABLE_DCDC": {
+      "type": "DeadTime",
+      "family": "SC05_GESTION_DCDC",
+      "position": [
+        301.0,
+        -128.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "RisingEdgeDelay": "0.005",
+        "FallingEdgeDelay": "0.0",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_P_DC_IN": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        26.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "max(0,i1*i2)",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "MES_INT_DC_IN": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        91.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_E_DC_IN": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        156.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "MES_P_DC_OUT": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        221.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "max(0,-i1*i2)",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "MES_INT_DC_OUT": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        286.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_E_DC_OUT": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        351.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "MES_P_DC_PERTE": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        416.0,
+        -538.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "0.38*i1*i1+i1*i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "MES_INT_DC_PERTE": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        26.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_E_DC_PERTE": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        91.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "MES_P_MOTEUR": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        156.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "4",
+        "Expression": "i1*i2+i3*i4",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "8"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "i4": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "i4": false,
+        "Out": false
+      }
+    },
+    "MES_INT_MOTEUR": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        221.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_E_MOTEUR": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        286.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "MES_UN_WATT": {
+      "type": "Constant",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        351.0,
+        -496.0
+      ],
+      "parameters": {
+        "Value": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Out": false
+      }
+    },
+    "MES_INT_TEST": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        416.0,
+        -496.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "MES_E_TEST": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        26.0,
+        -454.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "MES_T": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        91.0,
+        -454.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "time+0*i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": false
+      }
+    },
+    "FIN_U1": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        26.0,
+        -938.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_UR1": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        116.0,
+        -938.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_P1": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        206.0,
+        -938.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "-10*i1*i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "FIN_U2": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        296.0,
+        -938.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_UR2": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        386.0,
+        -938.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_P2": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        26.0,
+        -873.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "-10*i1*i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "FIN_U3": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        116.0,
+        -873.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_UR3": {
+      "type": "DifferentialVoltageProbe",
+      "family": "PUISSANCE_ET_MESURES",
+      "position": [
+        206.0,
+        -873.0
+      ],
+      "parameters": {
+        "Gain": "1.0",
+        "SamplingTime": "nan",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "2"
+      },
+      "pins": {
+        "P": "Simba.Data.DevicePin",
+        "N": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "Voltage": false,
+        "Current": false,
+        "Out": false
+      }
+    },
+    "FIN_P3": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        296.0,
+        -873.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "2",
+        "Expression": "-10*i1*i2",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "Out": false
+      }
+    },
+    "FIN_P_RESEAU": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        386.0,
+        -873.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "NumberOfInputs": "3",
+        "Expression": "i1+i2+i3",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "6"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "i2": "Simba.Data.DevicePin",
+        "i3": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "i2": false,
+        "i3": false,
+        "Out": false
+      }
+    },
+    "FIN_INT_RESEAU": {
+      "type": "Integral",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        26.0,
+        -808.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.0",
+        "Disabled": "False",
+        "InitialValue": "0.0",
+        "Lower": "-1000000000.0",
+        "Upper": "1000000000.0",
+        "WrappedMode": "False",
+        "TimeConstant": "1.0"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "4",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "In": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "In": false,
+        "Out": false
+      }
+    },
+    "FIN_E_RESEAU": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        116.0,
+        -808.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": true
+      }
+    },
+    "FIN_T": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        206.0,
+        -808.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "time+0*i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": true
+      }
+    },
+    "FIN_U_BUS": {
+      "type": "UserDefinedExpression",
+      "family": "SC06_BILAN_ENERGETIQUE",
+      "position": [
+        296.0,
+        -808.0
+      ],
+      "parameters": {
+        "SamplingTime": "0.001",
+        "NumberOfInputs": "1",
+        "Expression": "i1",
+        "Disabled": "False"
+      },
+      "geometry": {
+        "RotationAngle": "0",
+        "HorizontallyFlipped": "False",
+        "VerticallyFlipped": "False",
+        "UnrotatedWidth": "8",
+        "UnrotatedHeight": "4"
+      },
+      "pins": {
+        "i1": "Simba.Data.DevicePin",
+        "Out": "Simba.Data.DevicePin"
+      },
+      "scopes": {
+        "i1": false,
+        "Out": true
+      }
+    }
+  },
+  "nets": [
+    {
+      "id": "N001",
+      "pins": [
+        [
+          "AUTORISATION_PI_D",
+          "In1"
+        ],
+        [
+          "ERREUR_ID",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N002",
+      "pins": [
+        [
+          "AUTORISATION_PI_D",
+          "In2"
+        ],
+        [
+          "AUTORISATION_PI_Q",
+          "In2"
+        ],
+        [
+          "ENABLE_PWM",
+          "Out"
+        ],
+        [
+          "ENABLE_U_B",
+          "In2"
+        ],
+        [
+          "ENABLE_U_H",
+          "In2"
+        ],
+        [
+          "ENABLE_V_B",
+          "In2"
+        ],
+        [
+          "ENABLE_V_H",
+          "In2"
+        ],
+        [
+          "ENABLE_W_B",
+          "In2"
+        ],
+        [
+          "ENABLE_W_H",
+          "In2"
+        ],
+        [
+          "IQ_REF",
+          "In2"
+        ]
+      ]
+    },
+    {
+      "id": "N003",
+      "pins": [
+        [
+          "AUTORISATION_PI_D",
+          "Out"
+        ],
+        [
+          "PI_ID",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N004",
+      "pins": [
+        [
+          "AUTORISATION_PI_Q",
+          "In1"
+        ],
+        [
+          "ERREUR_IQ",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N005",
+      "pins": [
+        [
+          "AUTORISATION_PI_Q",
+          "Out"
+        ],
+        [
+          "PI_IQ",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N006",
+      "pins": [
+        [
+          "CHARGE_CONTROLEE",
+          "In"
+        ],
+        [
+          "COUPLE_REF",
+          "Out"
+        ],
+        [
+          "IQ_COMP_GRAV",
+          "i2"
+        ]
+      ]
+    },
+    {
+      "id": "N007",
+      "pins": [
+        [
+          "CHARGE_CONTROLEE",
+          "P"
+        ],
+        [
+          "CHARGE_MECANIQUE",
+          "P"
+        ],
+        [
+          "COUPLE_MOTEUR",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N008",
+      "pins": [
+        [
+          "COMPENSATION_FCEM",
+          "Out"
+        ],
+        [
+          "DECOUPLAGE_Q",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N009",
+      "pins": [
+        [
+          "COMPENSATION_FCEM",
+          "i1"
+        ],
+        [
+          "PI_IQ",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N010",
+      "pins": [
+        [
+          "COMPENSATION_FCEM",
+          "i2"
+        ],
+        [
+          "DECOUPLAGE_D",
+          "i2"
+        ],
+        [
+          "DECOUPLAGE_Q",
+          "i2"
+        ],
+        [
+          "ERREUR_VITESSE",
+          "i2"
+        ],
+        [
+          "N_DIAG_ECH",
+          "i1"
+        ],
+        [
+          "VITESSE_RPM",
+          "Out"
+        ],
+        [
+          "V_CABINE",
+          "i1"
+        ],
+        [
+          "X_CONT",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N011",
+      "pins": [
+        [
+          "COMPOSANTE_ZERO",
+          "Out"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "Zero"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "Zero"
+        ]
+      ]
+    },
+    {
+      "id": "N012",
+      "pins": [
+        [
+          "COMP_FREIN_OFF",
+          "In1"
+        ],
+        [
+          "SEUIL_OFF",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N013",
+      "pins": [
+        [
+          "COMP_FREIN_OFF",
+          "In2"
+        ],
+        [
+          "COMP_FREIN_ON",
+          "In1"
+        ],
+        [
+          "DCDC_CMD_ISO",
+          "i1"
+        ],
+        [
+          "DCDC_D_CMD",
+          "i3"
+        ],
+        [
+          "DCDC_I_REF",
+          "i1"
+        ],
+        [
+          "FIN_T",
+          "i1"
+        ],
+        [
+          "FIN_U_BUS",
+          "i1"
+        ],
+        [
+          "MES_P_DC_IN",
+          "i1"
+        ],
+        [
+          "MES_P_DC_OUT",
+          "i1"
+        ],
+        [
+          "MES_T",
+          "i1"
+        ],
+        [
+          "VP_DC",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N014",
+      "pins": [
+        [
+          "COMP_FREIN_OFF",
+          "Out"
+        ],
+        [
+          "RS_FREIN",
+          "R"
+        ]
+      ]
+    },
+    {
+      "id": "N015",
+      "pins": [
+        [
+          "COMP_FREIN_ON",
+          "In2"
+        ],
+        [
+          "SEUIL_ON",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N016",
+      "pins": [
+        [
+          "COMP_FREIN_ON",
+          "Out"
+        ],
+        [
+          "RS_FREIN",
+          "S"
+        ]
+      ]
+    },
+    {
+      "id": "N017",
+      "pins": [
+        [
+          "COMP_TM_U",
+          "Out"
+        ],
+        [
+          "COMP_U",
+          "In1"
+        ]
+      ]
+    },
+    {
+      "id": "N018",
+      "pins": [
+        [
+          "COMP_TM_U",
+          "i1"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "N019",
+      "pins": [
+        [
+          "COMP_TM_U",
+          "i2"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "N020",
+      "pins": [
+        [
+          "COMP_TM_V",
+          "Out"
+        ],
+        [
+          "COMP_V",
+          "In1"
+        ]
+      ]
+    },
+    {
+      "id": "N021",
+      "pins": [
+        [
+          "COMP_TM_V",
+          "i1"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "N022",
+      "pins": [
+        [
+          "COMP_TM_V",
+          "i2"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "N023",
+      "pins": [
+        [
+          "COMP_TM_W",
+          "Out"
+        ],
+        [
+          "COMP_W",
+          "In1"
+        ]
+      ]
+    },
+    {
+      "id": "N024",
+      "pins": [
+        [
+          "COMP_TM_W",
+          "i1"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "N025",
+      "pins": [
+        [
+          "COMP_TM_W",
+          "i2"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "N026",
+      "pins": [
+        [
+          "COMP_U",
+          "In2"
+        ],
+        [
+          "COMP_V",
+          "In2"
+        ],
+        [
+          "COMP_W",
+          "In2"
+        ],
+        [
+          "PORTEUSE_PWM",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N027",
+      "pins": [
+        [
+          "COMP_U",
+          "Out"
+        ],
+        [
+          "ENABLE_U_H",
+          "In1"
+        ],
+        [
+          "NOT_U",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N028",
+      "pins": [
+        [
+          "COMP_V",
+          "Out"
+        ],
+        [
+          "ENABLE_V_H",
+          "In1"
+        ],
+        [
+          "NOT_V",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N029",
+      "pins": [
+        [
+          "COMP_W",
+          "Out"
+        ],
+        [
+          "ENABLE_W_H",
+          "In1"
+        ],
+        [
+          "NOT_W",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N030",
+      "pins": [
+        [
+          "CONSTANTE_1",
+          "Out"
+        ],
+        [
+          "ID_MES",
+          "In2"
+        ],
+        [
+          "IQ_MES",
+          "In2"
+        ]
+      ]
+    },
+    {
+      "id": "N031",
+      "pins": [
+        [
+          "CORR_POSITION",
+          "Out"
+        ],
+        [
+          "N_CMD",
+          "i2"
+        ]
+      ]
+    },
+    {
+      "id": "N032",
+      "pins": [
+        [
+          "CORR_POSITION",
+          "i1"
+        ],
+        [
+          "ERREUR_XREF_DIAG",
+          "i1"
+        ],
+        [
+          "X_REF",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N033",
+      "pins": [
+        [
+          "CORR_POSITION",
+          "i2"
+        ],
+        [
+          "X_CONT",
+          "Out"
+        ],
+        [
+          "X_CONT_ECH",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N034",
+      "pins": [
+        [
+          "COUPLE_MOTEUR",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N035",
+      "pins": [
+        [
+          "COUPLE_MOTEUR",
+          "P"
+        ],
+        [
+          "PMSM_ASCENSEUR",
+          "R"
+        ],
+        [
+          "VITESSE_RPM",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N036",
+      "pins": [
+        [
+          "C_DC",
+          "N"
+        ],
+        [
+          "D2",
+          "Anode"
+        ],
+        [
+          "D4",
+          "Anode"
+        ],
+        [
+          "D6",
+          "Anode"
+        ],
+        [
+          "DCDC_C_SC",
+          "N"
+        ],
+        [
+          "DCDC_D_B",
+          "Anode"
+        ],
+        [
+          "DCDC_T_B",
+          "Emitter"
+        ],
+        [
+          "DCDC_VP_SC",
+          "N"
+        ],
+        [
+          "D_U_B",
+          "Anode"
+        ],
+        [
+          "D_V_B",
+          "Anode"
+        ],
+        [
+          "D_W_B",
+          "Anode"
+        ],
+        [
+          "R_FUITE",
+          "N"
+        ],
+        [
+          "T_FREIN",
+          "Emitter"
+        ],
+        [
+          "T_U_B",
+          "Emitter"
+        ],
+        [
+          "T_V_B",
+          "Emitter"
+        ],
+        [
+          "T_W_B",
+          "Emitter"
+        ],
+        [
+          "VP_DC",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N037",
+      "pins": [
+        [
+          "C_DC",
+          "P"
+        ],
+        [
+          "DCDC_I_BUS",
+          "P"
+        ],
+        [
+          "D_U_H",
+          "Cathode"
+        ],
+        [
+          "D_V_H",
+          "Cathode"
+        ],
+        [
+          "D_W_H",
+          "Cathode"
+        ],
+        [
+          "K1_BYPASS",
+          "N"
+        ],
+        [
+          "R_FREIN",
+          "P"
+        ],
+        [
+          "R_PRECHARGE",
+          "N"
+        ],
+        [
+          "T_U_H",
+          "Collector"
+        ],
+        [
+          "T_V_H",
+          "Collector"
+        ],
+        [
+          "T_W_H",
+          "Collector"
+        ],
+        [
+          "VP_DC",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N038",
+      "pins": [
+        [
+          "D1",
+          "Anode"
+        ],
+        [
+          "D2",
+          "Cathode"
+        ],
+        [
+          "L_RESEAU_1",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N039",
+      "pins": [
+        [
+          "D1",
+          "Cathode"
+        ],
+        [
+          "D3",
+          "Cathode"
+        ],
+        [
+          "D5",
+          "Cathode"
+        ],
+        [
+          "K1_BYPASS",
+          "P"
+        ],
+        [
+          "R_PRECHARGE",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N040",
+      "pins": [
+        [
+          "D3",
+          "Anode"
+        ],
+        [
+          "D4",
+          "Cathode"
+        ],
+        [
+          "L_RESEAU_2",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N041",
+      "pins": [
+        [
+          "D5",
+          "Anode"
+        ],
+        [
+          "D6",
+          "Cathode"
+        ],
+        [
+          "L_RESEAU_3",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N042",
+      "pins": [
+        [
+          "DCDC_CMD_ISO",
+          "Out"
+        ],
+        [
+          "DCDC_READY",
+          "In1"
+        ]
+      ]
+    },
+    {
+      "id": "N043",
+      "pins": [
+        [
+          "DCDC_CMD_ISO",
+          "i2"
+        ],
+        [
+          "DCDC_D_CMD",
+          "i2"
+        ],
+        [
+          "DCDC_I_REF",
+          "i2"
+        ],
+        [
+          "DCDC_VP_SC",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N044",
+      "pins": [
+        [
+          "DCDC_COMP_PWM",
+          "In1"
+        ],
+        [
+          "DCDC_MOD_PWM",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N045",
+      "pins": [
+        [
+          "DCDC_COMP_PWM",
+          "In2"
+        ],
+        [
+          "DCDC_PORTEUSE",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N046",
+      "pins": [
+        [
+          "DCDC_COMP_PWM",
+          "Out"
+        ],
+        [
+          "DCDC_ENABLE_H",
+          "In1"
+        ],
+        [
+          "DCDC_NOT_PWM",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N047",
+      "pins": [
+        [
+          "DCDC_C_SC",
+          "P"
+        ],
+        [
+          "DCDC_R_ESR",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N048",
+      "pins": [
+        [
+          "DCDC_DT_B",
+          "In"
+        ],
+        [
+          "DCDC_ENABLE_B",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N049",
+      "pins": [
+        [
+          "DCDC_DT_B",
+          "Out"
+        ],
+        [
+          "DCDC_T_B",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N050",
+      "pins": [
+        [
+          "DCDC_DT_H",
+          "In"
+        ],
+        [
+          "DCDC_ENABLE_H",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N051",
+      "pins": [
+        [
+          "DCDC_DT_H",
+          "Out"
+        ],
+        [
+          "DCDC_T_H",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N052",
+      "pins": [
+        [
+          "DCDC_D_B",
+          "Cathode"
+        ],
+        [
+          "DCDC_D_H",
+          "Anode"
+        ],
+        [
+          "DCDC_L_DCDC",
+          "P"
+        ],
+        [
+          "DCDC_T_B",
+          "Collector"
+        ],
+        [
+          "DCDC_T_H",
+          "Emitter"
+        ]
+      ]
+    },
+    {
+      "id": "N053",
+      "pins": [
+        [
+          "DCDC_D_CMD",
+          "Out"
+        ],
+        [
+          "DCDC_MOD_PWM",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N054",
+      "pins": [
+        [
+          "DCDC_D_CMD",
+          "i1"
+        ],
+        [
+          "DCDC_PI_I",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N055",
+      "pins": [
+        [
+          "DCDC_D_H",
+          "Cathode"
+        ],
+        [
+          "DCDC_I_BUS",
+          "N"
+        ],
+        [
+          "DCDC_T_H",
+          "Collector"
+        ]
+      ]
+    },
+    {
+      "id": "N056",
+      "pins": [
+        [
+          "DCDC_ENABLE_B",
+          "In1"
+        ],
+        [
+          "DCDC_NOT_PWM",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N057",
+      "pins": [
+        [
+          "DCDC_ENABLE_B",
+          "In2"
+        ],
+        [
+          "DCDC_ENABLE_DCDC",
+          "Out"
+        ],
+        [
+          "DCDC_ENABLE_H",
+          "In2"
+        ],
+        [
+          "DCDC_ERREUR_I",
+          "i3"
+        ],
+        [
+          "DCDC_I_REF",
+          "i3"
+        ]
+      ]
+    },
+    {
+      "id": "N058",
+      "pins": [
+        [
+          "DCDC_ENABLE_DCDC",
+          "In"
+        ],
+        [
+          "DCDC_K_ISO",
+          "In"
+        ],
+        [
+          "DCDC_RS_ISO",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "id": "N059",
+      "pins": [
+        [
+          "DCDC_ERREUR_I",
+          "Out"
+        ],
+        [
+          "DCDC_PI_I",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N060",
+      "pins": [
+        [
+          "DCDC_ERREUR_I",
+          "i1"
+        ],
+        [
+          "DCDC_I_REF",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N061",
+      "pins": [
+        [
+          "DCDC_ERREUR_I",
+          "i2"
+        ],
+        [
+          "DCDC_I_L",
+          "Out"
+        ],
+        [
+          "MES_P_DC_PERTE",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N062",
+      "pins": [
+        [
+          "DCDC_I_BUS",
+          "Out"
+        ],
+        [
+          "MES_P_DC_IN",
+          "i2"
+        ],
+        [
+          "MES_P_DC_OUT",
+          "i2"
+        ]
+      ]
+    },
+    {
+      "id": "N063",
+      "pins": [
+        [
+          "DCDC_I_L",
+          "N"
+        ],
+        [
+          "DCDC_K_ISO",
+          "P"
+        ],
+        [
+          "DCDC_R_ISO_FUITE",
+          "P"
+        ],
+        [
+          "DCDC_VP_ISO",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N064",
+      "pins": [
+        [
+          "DCDC_I_L",
+          "P"
+        ],
+        [
+          "DCDC_R_SERIE",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N065",
+      "pins": [
+        [
+          "DCDC_K_ISO",
+          "N"
+        ],
+        [
+          "DCDC_R_ESR",
+          "P"
+        ],
+        [
+          "DCDC_R_ISO_FUITE",
+          "N"
+        ],
+        [
+          "DCDC_VP_ISO",
+          "N"
+        ],
+        [
+          "DCDC_VP_SC",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N066",
+      "pins": [
+        [
+          "DCDC_L_DCDC",
+          "N"
+        ],
+        [
+          "DCDC_R_SERIE",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N067",
+      "pins": [
+        [
+          "DCDC_READY",
+          "In2"
+        ],
+        [
+          "DCDC_SEUIL_READY",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N068",
+      "pins": [
+        [
+          "DCDC_READY",
+          "Out"
+        ],
+        [
+          "DCDC_RS_ISO",
+          "S"
+        ]
+      ]
+    },
+    {
+      "id": "N069",
+      "pins": [
+        [
+          "DCDC_RESET_ISO",
+          "Out"
+        ],
+        [
+          "DCDC_RS_ISO",
+          "R"
+        ]
+      ]
+    },
+    {
+      "id": "N070",
+      "pins": [
+        [
+          "DCDC_RS_ISO",
+          "notQ"
+        ]
+      ]
+    },
+    {
+      "id": "N071",
+      "pins": [
+        [
+          "DCDC_VP_ISO",
+          "Out"
+        ],
+        [
+          "MES_P_DC_PERTE",
+          "i2"
+        ]
+      ]
+    },
+    {
+      "id": "N072",
+      "pins": [
+        [
+          "DECOUPLAGE_D",
+          "Out"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "N073",
+      "pins": [
+        [
+          "DECOUPLAGE_D",
+          "i1"
+        ],
+        [
+          "PI_ID",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N074",
+      "pins": [
+        [
+          "DECOUPLAGE_D",
+          "i3"
+        ],
+        [
+          "ERREUR_IQ",
+          "i2"
+        ],
+        [
+          "IQ_MES",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N075",
+      "pins": [
+        [
+          "DECOUPLAGE_Q",
+          "Out"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "id": "N076",
+      "pins": [
+        [
+          "DECOUPLAGE_Q",
+          "i3"
+        ],
+        [
+          "ERREUR_ID",
+          "i2"
+        ],
+        [
+          "ID_MES",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N077",
+      "pins": [
+        [
+          "DT_U_B",
+          "In"
+        ],
+        [
+          "ENABLE_U_B",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N078",
+      "pins": [
+        [
+          "DT_U_B",
+          "Out"
+        ],
+        [
+          "T_U_B",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N079",
+      "pins": [
+        [
+          "DT_U_H",
+          "In"
+        ],
+        [
+          "ENABLE_U_H",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N080",
+      "pins": [
+        [
+          "DT_U_H",
+          "Out"
+        ],
+        [
+          "T_U_H",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N081",
+      "pins": [
+        [
+          "DT_V_B",
+          "In"
+        ],
+        [
+          "ENABLE_V_B",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N082",
+      "pins": [
+        [
+          "DT_V_B",
+          "Out"
+        ],
+        [
+          "T_V_B",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N083",
+      "pins": [
+        [
+          "DT_V_H",
+          "In"
+        ],
+        [
+          "ENABLE_V_H",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N084",
+      "pins": [
+        [
+          "DT_V_H",
+          "Out"
+        ],
+        [
+          "T_V_H",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N085",
+      "pins": [
+        [
+          "DT_W_B",
+          "In"
+        ],
+        [
+          "ENABLE_W_B",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N086",
+      "pins": [
+        [
+          "DT_W_B",
+          "Out"
+        ],
+        [
+          "T_W_B",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N087",
+      "pins": [
+        [
+          "DT_W_H",
+          "In"
+        ],
+        [
+          "ENABLE_W_H",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N088",
+      "pins": [
+        [
+          "DT_W_H",
+          "Out"
+        ],
+        [
+          "T_W_H",
+          "Gate"
+        ]
+      ]
+    },
+    {
+      "id": "N089",
+      "pins": [
+        [
+          "D_U_B",
+          "Cathode"
+        ],
+        [
+          "D_U_H",
+          "Anode"
+        ],
+        [
+          "I_U",
+          "P"
+        ],
+        [
+          "T_U_B",
+          "Collector"
+        ],
+        [
+          "T_U_H",
+          "Emitter"
+        ],
+        [
+          "U_UV",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N090",
+      "pins": [
+        [
+          "D_V_B",
+          "Cathode"
+        ],
+        [
+          "D_V_H",
+          "Anode"
+        ],
+        [
+          "I_V",
+          "P"
+        ],
+        [
+          "T_V_B",
+          "Collector"
+        ],
+        [
+          "T_V_H",
+          "Emitter"
+        ],
+        [
+          "U_UV",
+          "N"
+        ],
+        [
+          "U_WV",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N091",
+      "pins": [
+        [
+          "D_W_B",
+          "Cathode"
+        ],
+        [
+          "D_W_H",
+          "Anode"
+        ],
+        [
+          "I_W",
+          "P"
+        ],
+        [
+          "T_W_B",
+          "Collector"
+        ],
+        [
+          "T_W_H",
+          "Emitter"
+        ],
+        [
+          "U_WV",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N092",
+      "pins": [
+        [
+          "ENABLE_U_B",
+          "In1"
+        ],
+        [
+          "NOT_U",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N093",
+      "pins": [
+        [
+          "ENABLE_V_B",
+          "In1"
+        ],
+        [
+          "NOT_V",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N094",
+      "pins": [
+        [
+          "ENABLE_W_B",
+          "In1"
+        ],
+        [
+          "NOT_W",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N095",
+      "pins": [
+        [
+          "ERREUR_ID",
+          "i1"
+        ],
+        [
+          "ID_REF",
+          "Out"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "N096",
+      "pins": [
+        [
+          "ERREUR_IQ",
+          "i1"
+        ],
+        [
+          "IQ_REF",
+          "Out"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "id": "N097",
+      "pins": [
+        [
+          "ERREUR_VITESSE",
+          "Out"
+        ],
+        [
+          "PI_VITESSE",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N098",
+      "pins": [
+        [
+          "ERREUR_VITESSE",
+          "i1"
+        ],
+        [
+          "N_CMD",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N099",
+      "pins": [
+        [
+          "ERREUR_XREF_DIAG",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N100",
+      "pins": [
+        [
+          "ERREUR_XREF_DIAG",
+          "i2"
+        ],
+        [
+          "HORLOGE_DIAG",
+          "i1"
+        ],
+        [
+          "HORLOGE_VIT_DIAG",
+          "i1"
+        ],
+        [
+          "N_MAX",
+          "Out"
+        ],
+        [
+          "N_REF",
+          "i1"
+        ],
+        [
+          "X_REF",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N101",
+      "pins": [
+        [
+          "FIN_E_RESEAU",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N102",
+      "pins": [
+        [
+          "FIN_E_RESEAU",
+          "i1"
+        ],
+        [
+          "FIN_INT_RESEAU",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N103",
+      "pins": [
+        [
+          "FIN_INT_RESEAU",
+          "In"
+        ],
+        [
+          "FIN_P_RESEAU",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N104",
+      "pins": [
+        [
+          "FIN_P1",
+          "Out"
+        ],
+        [
+          "FIN_P_RESEAU",
+          "i1"
+        ]
+      ]
+    },
+    {
+      "id": "N105",
+      "pins": [
+        [
+          "FIN_P1",
+          "i1"
+        ],
+        [
+          "FIN_U1",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N106",
+      "pins": [
+        [
+          "FIN_P1",
+          "i2"
+        ],
+        [
+          "FIN_UR1",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N107",
+      "pins": [
+        [
+          "FIN_P2",
+          "Out"
+        ],
+        [
+          "FIN_P_RESEAU",
+          "i2"
+        ]
+      ]
+    },
+    {
+      "id": "N108",
+      "pins": [
+        [
+          "FIN_P2",
+          "i1"
+        ],
+        [
+          "FIN_U2",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N109",
+      "pins": [
+        [
+          "FIN_P2",
+          "i2"
+        ],
+        [
+          "FIN_UR2",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N110",
+      "pins": [
+        [
+          "FIN_P3",
+          "Out"
+        ],
+        [
+          "FIN_P_RESEAU",
+          "i3"
+        ]
+      ]
+    },
+    {
+      "id": "N111",
+      "pins": [
+        [
+          "FIN_P3",
+          "i1"
+        ],
+        [
+          "FIN_U3",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N112",
+      "pins": [
+        [
+          "FIN_P3",
+          "i2"
+        ],
+        [
+          "FIN_UR3",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N113",
+      "pins": [
+        [
+          "FIN_T",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N114",
+      "pins": [
+        [
+          "FIN_U1",
+          "N"
+        ],
+        [
+          "FIN_U2",
+          "N"
+        ],
+        [
+          "FIN_U3",
+          "N"
+        ],
+        [
+          "Ground1",
+          "G"
+        ],
+        [
+          "V1_L1",
+          "N"
+        ],
+        [
+          "V2_L2",
+          "N"
+        ],
+        [
+          "V3_L3",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N115",
+      "pins": [
+        [
+          "FIN_U1",
+          "P"
+        ],
+        [
+          "FIN_UR1",
+          "N"
+        ],
+        [
+          "R_RESEAU_1",
+          "N"
+        ],
+        [
+          "V1_L1",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N116",
+      "pins": [
+        [
+          "FIN_U2",
+          "P"
+        ],
+        [
+          "FIN_UR2",
+          "N"
+        ],
+        [
+          "R_RESEAU_2",
+          "N"
+        ],
+        [
+          "V2_L2",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N117",
+      "pins": [
+        [
+          "FIN_U3",
+          "P"
+        ],
+        [
+          "FIN_UR3",
+          "N"
+        ],
+        [
+          "R_RESEAU_3",
+          "N"
+        ],
+        [
+          "V3_L3",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N118",
+      "pins": [
+        [
+          "FIN_UR1",
+          "P"
+        ],
+        [
+          "L_RESEAU_1",
+          "N"
+        ],
+        [
+          "R_RESEAU_1",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N119",
+      "pins": [
+        [
+          "FIN_UR2",
+          "P"
+        ],
+        [
+          "L_RESEAU_2",
+          "N"
+        ],
+        [
+          "R_RESEAU_2",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N120",
+      "pins": [
+        [
+          "FIN_UR3",
+          "P"
+        ],
+        [
+          "L_RESEAU_3",
+          "N"
+        ],
+        [
+          "R_RESEAU_3",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N121",
+      "pins": [
+        [
+          "FIN_U_BUS",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N122",
+      "pins": [
+        [
+          "GND_DIAG_Q",
+          "G"
+        ],
+        [
+          "R_DIAG_Q",
+          "N"
+        ],
+        [
+          "V_DIAG_Q",
+          "N"
+        ]
+      ]
+    },
+    {
+      "id": "N123",
+      "pins": [
+        [
+          "HORLOGE_DIAG",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N124",
+      "pins": [
+        [
+          "HORLOGE_VIT_DIAG",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N125",
+      "pins": [
+        [
+          "ID_MES",
+          "In1"
+        ],
+        [
+          "PARK_ABC_DQ",
+          "D"
+        ]
+      ]
+    },
+    {
+      "id": "N126",
+      "pins": [
+        [
+          "IQ_COMP_GRAV",
+          "Out"
+        ],
+        [
+          "IQ_REF",
+          "In1"
+        ]
+      ]
+    },
+    {
+      "id": "N127",
+      "pins": [
+        [
+          "IQ_COMP_GRAV",
+          "i1"
+        ],
+        [
+          "PI_VITESSE",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N128",
+      "pins": [
+        [
+          "IQ_MES",
+          "In1"
+        ],
+        [
+          "PARK_ABC_DQ",
+          "Q"
+        ]
+      ]
+    },
+    {
+      "id": "N129",
+      "pins": [
+        [
+          "I_U",
+          "N"
+        ],
+        [
+          "PMSM_ASCENSEUR",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "N130",
+      "pins": [
+        [
+          "I_U",
+          "Out"
+        ],
+        [
+          "MES_P_MOTEUR",
+          "i2"
+        ],
+        [
+          "PARK_ABC_DQ",
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "N131",
+      "pins": [
+        [
+          "I_V",
+          "N"
+        ],
+        [
+          "PMSM_ASCENSEUR",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "N132",
+      "pins": [
+        [
+          "I_V",
+          "Out"
+        ],
+        [
+          "PARK_ABC_DQ",
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "N133",
+      "pins": [
+        [
+          "I_W",
+          "N"
+        ],
+        [
+          "PMSM_ASCENSEUR",
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "N134",
+      "pins": [
+        [
+          "I_W",
+          "Out"
+        ],
+        [
+          "MES_P_MOTEUR",
+          "i4"
+        ],
+        [
+          "PARK_ABC_DQ",
+          "C"
+        ]
+      ]
+    },
+    {
+      "id": "N135",
+      "pins": [
+        [
+          "MES_E_DC_IN",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N136",
+      "pins": [
+        [
+          "MES_E_DC_IN",
+          "i1"
+        ],
+        [
+          "MES_INT_DC_IN",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N137",
+      "pins": [
+        [
+          "MES_E_DC_OUT",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N138",
+      "pins": [
+        [
+          "MES_E_DC_OUT",
+          "i1"
+        ],
+        [
+          "MES_INT_DC_OUT",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N139",
+      "pins": [
+        [
+          "MES_E_DC_PERTE",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N140",
+      "pins": [
+        [
+          "MES_E_DC_PERTE",
+          "i1"
+        ],
+        [
+          "MES_INT_DC_PERTE",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N141",
+      "pins": [
+        [
+          "MES_E_MOTEUR",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N142",
+      "pins": [
+        [
+          "MES_E_MOTEUR",
+          "i1"
+        ],
+        [
+          "MES_INT_MOTEUR",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N143",
+      "pins": [
+        [
+          "MES_E_TEST",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N144",
+      "pins": [
+        [
+          "MES_E_TEST",
+          "i1"
+        ],
+        [
+          "MES_INT_TEST",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N145",
+      "pins": [
+        [
+          "MES_INT_DC_IN",
+          "In"
+        ],
+        [
+          "MES_P_DC_IN",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N146",
+      "pins": [
+        [
+          "MES_INT_DC_OUT",
+          "In"
+        ],
+        [
+          "MES_P_DC_OUT",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N147",
+      "pins": [
+        [
+          "MES_INT_DC_PERTE",
+          "In"
+        ],
+        [
+          "MES_P_DC_PERTE",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N148",
+      "pins": [
+        [
+          "MES_INT_MOTEUR",
+          "In"
+        ],
+        [
+          "MES_P_MOTEUR",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N149",
+      "pins": [
+        [
+          "MES_INT_TEST",
+          "In"
+        ],
+        [
+          "MES_UN_WATT",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N150",
+      "pins": [
+        [
+          "MES_P_MOTEUR",
+          "i1"
+        ],
+        [
+          "U_UV",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N151",
+      "pins": [
+        [
+          "MES_P_MOTEUR",
+          "i3"
+        ],
+        [
+          "U_WV",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N152",
+      "pins": [
+        [
+          "MES_T",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N153",
+      "pins": [
+        [
+          "N_CMD",
+          "i1"
+        ],
+        [
+          "N_REF",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N154",
+      "pins": [
+        [
+          "N_DIAG_ECH",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N155",
+      "pins": [
+        [
+          "PARK_ABC_DQ",
+          "Angle"
+        ],
+        [
+          "PARK_DQ_ABC",
+          "Angle"
+        ],
+        [
+          "PARK_IREF_ABC",
+          "Angle"
+        ],
+        [
+          "PMSM_ASCENSEUR",
+          "Angle"
+        ]
+      ]
+    },
+    {
+      "id": "N156",
+      "pins": [
+        [
+          "PARK_ABC_DQ",
+          "Zero"
+        ]
+      ]
+    },
+    {
+      "id": "N157",
+      "pins": [
+        [
+          "RS_FREIN",
+          "Q"
+        ],
+        [
+          "T_FREIN",
+          "Gate"
+        ],
+        [
+          "V_DIAG_Q",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N158",
+      "pins": [
+        [
+          "RS_FREIN",
+          "notQ"
+        ]
+      ]
+    },
+    {
+      "id": "N159",
+      "pins": [
+        [
+          "R_DIAG_Q",
+          "P"
+        ],
+        [
+          "V_DIAG_Q",
+          "P"
+        ]
+      ]
+    },
+    {
+      "id": "N160",
+      "pins": [
+        [
+          "R_FREIN",
+          "N"
+        ],
+        [
+          "R_FUITE",
+          "P"
+        ],
+        [
+          "T_FREIN",
+          "Collector"
+        ]
+      ]
+    },
+    {
+      "id": "N161",
+      "pins": [
+        [
+          "V_CABINE",
+          "Out"
+        ],
+        [
+          "X_MES",
+          "In"
+        ]
+      ]
+    },
+    {
+      "id": "N162",
+      "pins": [
+        [
+          "X_CONT_ECH",
+          "Out"
+        ]
+      ]
+    },
+    {
+      "id": "N163",
+      "pins": [
+        [
+          "X_MES",
+          "Out"
+        ]
+      ]
+    }
+  ]
+}

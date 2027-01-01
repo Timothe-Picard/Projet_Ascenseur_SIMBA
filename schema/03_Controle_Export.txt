@@ -1,0 +1,12 @@
+Export documentaire du design ORIGINAL : 15D1 - PMSM retour avec stockage 22.2s
+Aucune duplication de design, modification, sauvegarde du projet ou simulation.
+Le regroupement est uniquement fonctionnel/documentaire ; aucun sous-circuit natif cree.
+Dessin natif : 01_Schema_Original_15D1.svg
+Composants : 173
+Broches : 433
+Paires : 682
+FIN_P1.i2 / FIN_UR1.Out : True
+Inventaire attendu : True
+SHA256 source avant/apres identique : aa336ff2e4b3ee06adbdd84add2696c6e4daeb7781b4809029b966b7dd26df68
+Aucune simulation lancee. Aucun fichier .jsimba cree.
+Les resultats numeriques 15C/15D ne sont pas modifies.
